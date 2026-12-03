@@ -18,10 +18,6 @@
       "flashingConfig": {
         "flashingEnabled": true,
         "haltAfterReset": false,
-        "formatOptions": {
-          //!MODIFY (or remove). Valid values are: 'bin', 'hex', 'elf'(default), 'idf'
-          "format": "elf"
-        }
       },
       "coreConfigs": [
         {
