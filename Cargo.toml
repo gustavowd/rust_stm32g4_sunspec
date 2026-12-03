@@ -9,7 +9,7 @@ edition = "2021"
 heapless = { version = "0.9.3", default-features = false }
 crc16 = "0.4"
 rmodbus = { version = "0.13", default-features = false, features = ["heapless"] }
-sunspec-models = { version = "0.7.0", default-features = false, features = ["heapless"] }
+sunspec-models = { version = "0.7.1", default-features = false, features = ["heapless"] }
 
 [target.'cfg(all(target_arch = "arm", target_os = "none"))'.dependencies]
 cortex-m = { version = "0.7.10", features = ["critical-section-single-core", "inline-asm"] }
